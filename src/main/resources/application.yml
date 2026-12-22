@@ -1,0 +1,16 @@
+spring:
+  config:
+    import: optional:classpath:application-local.yml
+
+langchain4j:
+  open-ai:
+    chat-model:
+      base-url: https://api.deepseek.com
+      model-name: deepseek-flash
+      api-key: ${DEEPSEEK_API_KEY:}
+      log-requests: true
+      log-responses: true
+
+logging:
+  level:
+    dev.langchain4j: debug
