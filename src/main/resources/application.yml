@@ -10,6 +10,12 @@ langchain4j:
       api-key: ${DEEPSEEK_API_KEY:}
       log-requests: true
       log-responses: true
+    streaming-chat-model:
+      base-url: https://api.deepseek.com
+      model-name: deepseek-flash
+      api-key: ${DEEPSEEK_API_KEY:}
+      log-requests: true
+      log-responses: true
 
 logging:
   level:

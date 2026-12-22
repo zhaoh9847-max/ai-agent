@@ -12,12 +12,12 @@ public class CommonConfig {
     @Autowired
     private OpenAiChatModel model;
 
-    @Bean
+/*    @Bean
     public ConsultantService consultantService(){
         ConsultantService build = AiServices.builder(ConsultantService.class)
                 .chatModel(model)
                 .build();
         return build;
-    }
+    }*/
 
 }
